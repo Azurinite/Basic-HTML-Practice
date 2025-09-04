@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>My Favorite Activity!</title>
+    </head>
+    <body>
+        <h1>Literary Writing</h1>
+        <p>I've been (seriously) writing for about a year now. Though I don't have any qualms to consider myself an expert, I do take pride in having a little bit of experience in it.</p>
+
+        <h2>What stories do I write?</h2>
+        <p>I primarily focus on one called <em>"Bladelands,"</em> a sort of dystopia where handling weapons is legalized. I like to use it to make themes around human nature.</p>
+        <p>When my friends want me to, I help them edit any writing they produce as well.</p>
+
+        <h2>Why do I like to write?</h2>
+
+        <p>There are many reasons I write beyond just having fun:</p>
+        <ul>
+         <li>I like to send a message with my writing and share profound lessons.</li>
+         <li>I motivate others, like my friends, to take on writing or other creative tasks by committing to it.</li>
+         <li>I enjoy playing around with English and exploring unique ways to string together words.</li>
+         <li>I explore perspectives by writing in the views of characters with unique traits--down to the syntax they use when they describe events!</li>
+        </ul>
+
+        <h2>How do I stay motivated?</h2>
+        <p>As I've personally experienced and have had <em>many</em> of my friends remark, staying motivated is difficult, especially when you're writing a novel. So how do I keep my writing consistent?</p>
+        <p>Well, the basic premise is <strong>discipline</strong>. That is, you kinda have to just force yourself to keep trying, even if you've got a writer's block. If you need the motivation to start, consider the following:</p>
+        <ol>
+            <li>Set a specific time to start writing each day. Setting a specific time frame, for example 1-2 hours, can also help. Don't make the time frame too long, or you may be demotivated by its length!</li>
+            <li>Make an environment. If you like silence, stay in a silent room if you write. If you need sound, put on some music in the background. Try to keep your surroundings organized.</li>
+            <li>If you have a writers block--can't think of what to put down on the page--don't distract yourself with videogames or the like. Take a walk, or do something that will clear your mind rather than distract it. An idea should come eventually.</li>
+        </ol>
+    </body>
+</html>
